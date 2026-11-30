@@ -20,9 +20,12 @@ from .episode import PAUZES
 # In een cloudsessie loopt verkeer via een proxy met een eigen certificaat. edge-tts
 # gebruikt een vaste certificaatbundel, dus voegen we de bundel van de omgeving toe.
 _ca = os.environ.get("SSL_CERT_FILE")
-if _ca and os.path.exists(_ca) and hasattr(_edge_communicate, "_SSL_CTX"):
+# De naam van die context verschilt per versie van edge-tts: oudere versies hebben
+# communicate._SSL_CTX, nieuwere (7.x) communicate.SSL_CTX uit edge_tts.network.
+_ctx = getattr(_edge_communicate, "_SSL_CTX", None) or getattr(_edge_communicate, "SSL_CTX", None)
+if _ca and os.path.exists(_ca) and _ctx is not None:
     try:
-        _edge_communicate._SSL_CTX.load_verify_locations(cafile=_ca)
+        _ctx.load_verify_locations(cafile=_ca)
     except Exception as exc:  # pragma: no cover - alleen relevant achter een proxy
         log(f"Let op: extra certificaatbundel kon niet worden geladen ({exc}).")
 
