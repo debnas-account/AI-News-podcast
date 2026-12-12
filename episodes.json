@@ -1,0 +1,1336 @@
+[
+  {
+    "datum": "2026-12-12",
+    "titel": "OpenAI launches GPT-6.3 Astra under pressure, Maryland declares a cyber emergency",
+    "samenvatting": "OpenAI releases GPT-6.3 Astra as reports say it is missing internal revenue targets and its hardware reveal slips to 2027. Plus Maryland's state of emergency and a new White House cyber memo, an Anthropic economics paper on accelerating AI progress, Texas data centers without customers, and in the Netherlands money for an AI safety institute and a study of AI videos aimed at toddlers.",
+    "bestand": "audio/ai-news-2026-12-12.mp3",
+    "bytes": 4402422,
+    "duur": 550.2,
+    "gepubliceerd": "2026-12-12T04:16:50+01:00",
+    "bronnen": [
+      {
+        "titel": "Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "bron": "OpenAI"
+      },
+      {
+        "titel": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+        "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html",
+        "bron": "Bloomberg via Yahoo Finance"
+      },
+      {
+        "titel": "OpenAI will not reveal hardware device in 2026 as planned",
+        "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+        "bron": "Fortune"
+      },
+      {
+        "titel": "Maryland declares state of emergency after cybersecurity incident targets unemployment system",
+        "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
+        "bron": "CBS Baltimore"
+      },
+      {
+        "titel": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state's unemployment system",
+        "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/",
+        "bron": "StateScoop"
+      },
+      {
+        "titel": "Trump signs memo to boost use of AI to protect federal networks",
+        "url": "https://www.spokesman.com/stories/2026/dec/11/trump-signs-memo-to-boost-use-of-ai-to-protect-fed/",
+        "bron": "Bloomberg via The Spokesman-Review"
+      },
+      {
+        "titel": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+        "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "AI could become vastly more capable than humans by 2028, study warns",
+        "url": "https://www.euronews.com/2026/12/11/ai-could-become-vastly-more-capable-than-humans-by-2028-study-warns",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "Greg Abbott's data center audit cleared 344 Texas projects. Most proposed sites have no customers",
+        "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
+        "bron": "Fortune"
+      },
+      {
+        "titel": "Jensen Huang had another bad day in Congress",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Anthropic, GM and Hilton join the Nasdaq-100 as CoreWeave is dropped",
+        "url": "https://mlq.ai/news/anthropic-gm-and-hilton-join-the-nasdaq-100-as-coreweave-is-dropped/",
+        "bron": "MLQ.ai"
+      },
+      {
+        "titel": "Midjourney is back with a major V9 update to its AI image generator",
+        "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Goedemorgen AI op 11 december: geld voor AI-veiligheid",
+        "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-11-december-2026",
+        "bron": "AI Wereld"
+      },
+      {
+        "titel": "Volt en PRO verdelen miljoenen voor AI: 8 miljoen voor veiligheidsinstituut",
+        "url": "https://www.villamedia.nl/artikel/volt-en-pro-verdelen-miljoenen-voor-ai-8-miljoen-voor-veiligheidsinstituut",
+        "bron": "Villamedia / ANP"
+      },
+      {
+        "titel": "Dassen en Klaver willen extra AI-geld besteden aan veiligheidsinstituut, kabinetsadviseur en talent",
+        "url": "https://standvanai.nl/gebeurtenis/270-dassen-en-klaver-willen-extra-ai-geld-besteden-aan",
+        "bron": "Stand van AI"
+      },
+      {
+        "titel": "'AI-Babybait' op YouTube ziet er onschuldig uit, maar baart deskundigen zorgen",
+        "url": "https://www.bright.nl/nieuws/2169004/ai-babybait-op-youtube-ziet-er-onschuldig-uit-maar-baart-deskundigen-zorgen.html",
+        "bron": "Bright"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-11",
+    "titel": "Nvidia wants to keep ownership of its chips, Anthropic raises a risk rating and Getty loses on appeal",
+    "samenvatting": "Jensen Huang tells Congress that Nvidia will keep ownership of the systems it supplies to cloud providers, as its shares give back their entire rally. Plus Anthropic rating the risk from automated AI research as uncertain, TIME's Person of the Year, Getty's lost appeal against Stability AI, an EU plan to ban dismissal by algorithm, and in the Netherlands a new AI Act sandbox and the US bill that could hit ASML.",
+    "bestand": "audio/ai-news-2026-12-11.mp3",
+    "bytes": 4465136,
+    "duur": 558.1,
+    "gepubliceerd": "2026-12-11T04:15:22+01:00",
+    "bronnen": [
+      {
+        "titel": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+        "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "Nvidia's stock gives back its Huang bump entirely",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+        "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+        "bron": "The New York Times"
+      },
+      {
+        "titel": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "bron": "Anthropic"
+      },
+      {
+        "titel": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates",
+        "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Why Dario Amodei Is TIME's 2026 Person of the Year",
+        "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+        "bron": "TIME"
+      },
+      {
+        "titel": "Google engineer resigns over 'reckless pace of AI development'",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+        "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "EU wil verbieden dat AI werknemers ontslaat: een mens moet altijd beslissen",
+        "url": "https://www.bright.nl/nieuws/2168631/eu-wil-verbieden-dat-ai-werknemers-ontslaat-een-mens-moet-altijd-beslissen.html",
+        "bron": "Bright"
+      },
+      {
+        "titel": "EU to ensure nobody gets fired by an AI agent",
+        "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "DeepSeek mikt op beurswaardering van 250 miljard",
+        "url": "https://www.techzine.nl/nieuws/analytics/584934/deepseek-mikt-op-beurswaardering-van-250-miljard/",
+        "bron": "Techzine"
+      },
+      {
+        "titel": "Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+        "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1",
+        "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+        "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Investing in San Francisco",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "bron": "OpenAI"
+      },
+      {
+        "titel": "Kort: 3,4 miljoen voor deftechbedrijf LiveDrop, Dutch AI Regulatory Sandbox geopend (en meer)",
+        "url": "https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/",
+        "bron": "Computable"
+      },
+      {
+        "titel": "Amerikaanse Match Act bijna voldongen feit",
+        "url": "https://www.computable.nl/2026/12/10/amerikaanse-match-act-bijna-voldongen-feit/",
+        "bron": "Computable"
+      },
+      {
+        "titel": "Europe seeks to halt global US controls on AI hardware",
+        "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8",
+        "bron": "Financial Times"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-10",
+    "titel": "Nvidia's filing lists new risks, AI attacks hit US jobless systems and an open model catches up",
+    "samenvatting": "Nvidia's delayed quarterly filing lists eleven risk factors and cuts Jensen Huang's salary to one dollar, while AI-driven attacks hit unemployment systems in at least 17 US states. Plus Britain's AI Security Institute on an open-weight Chinese model matching a closed frontier model at hacking, Nscale pausing its Anthropic data center, Senator Hawley's moratorium bill, OpenAI's new violence interventions, and in the Netherlands a copyright lawsuit against Meta and the first UWV study on AI and jobs.",
+    "bestand": "audio/ai-news-2026-12-10.mp3",
+    "bytes": 4843174,
+    "duur": 605.3,
+    "gepubliceerd": "2026-12-10T04:14:34+01:00",
+    "bronnen": [
+      {
+        "titel": "Nvidia just issued a slew of new warnings about problems with its business",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "AI-driven attacks hit unemployment systems in 17 states, including South Carolina",
+        "url": "https://www.wsoctv.com/news/local/ai-driven-attacks-hit-unemployment-systems-17-states-including-south-carolina/5T7LGLTGNNAGHAAQMQV53DXOXM/",
+        "bron": "WSOC-TV / Associated Press"
+      },
+      {
+        "titel": "AI attacks targeted at least 17 US states' unemployment systems",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "bron": "The Guardian"
+      },
+      {
+        "titel": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "bron": "AI Security Institute"
+      },
+      {
+        "titel": "Nscale pauses its West Virginia campus for Anthropic until financing closes",
+        "url": "https://mlq.ai/news/nscale-pauses-its-west-virginia-campus-for-anthropic-until-financing-closes/",
+        "bron": "MLQ.ai"
+      },
+      {
+        "titel": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Nscale Faces Cash Crunch, Axes $1.65 Billion Anyscale Deal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Americans have majorly soured on AI this year, Pew poll finds",
+        "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "bron": "OpenAI"
+      },
+      {
+        "titel": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+        "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+        "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Samsung to buy US cooling firm for $14.5bn in AI data centre push",
+        "url": "https://www.euronews.com/2026/12/09/samsung-to-buy-us-cooling-firm-for-145bn-in-ai-data-centre-push",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "How much water and electricity does AI use?",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "bron": "OpenAI"
+      },
+      {
+        "titel": "Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten",
+        "url": "https://nos.nl/l/2643028",
+        "bron": "NOS"
+      },
+      {
+        "titel": "UWV ziet minder werk op klantenservice, financiële afdelingen en reclame door AI",
+        "url": "https://nos.nl/l/2642964",
+        "bron": "NOS"
+      },
+      {
+        "titel": "Kamervragen over het kraken van encryptie door AI-bedrijven",
+        "url": "https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven",
+        "bron": "Security.NL"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-09",
+    "titel": "Anthropic bans code-breaking with Claude, Microsoft seeks curbs and the Tumbler Ridge chat logs",
+    "samenvatting": "Anthropic blocks all users from using its newest models to attack widely used encryption, and Microsoft's Brad Smith asks Congress for the power to halt dangerous model releases. Plus the ChatGPT logs in the Tumbler Ridge lawsuits, new charges in the Megaspeed chip diversion case, the New York Times suing SpaceXAI over Grok, Google's Nano Banana 3 and the NSA on foreign spies targeting AI labs.",
+    "bestand": "audio/ai-news-2026-12-09.mp3",
+    "bytes": 4110073,
+    "duur": 513.7,
+    "gepubliceerd": "2026-12-09T04:14:00+01:00",
+    "bronnen": [
+      {
+        "titel": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+        "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "bron": "CNBC"
+      },
+      {
+        "titel": "Microsoft wil wettelijke grenzen voor de gevaarlijkste AI",
+        "url": "https://www.techzine.nl/nieuws/applications/584859/microsoft-wil-wettelijke-grenzen-voor-de-gevaarlijkste-ai/",
+        "bron": "Techzine"
+      },
+      {
+        "titel": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+        "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+        "bron": "CNBC"
+      },
+      {
+        "titel": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+        "bron": "The Guardian"
+      },
+      {
+        "titel": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "CEO linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+        "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Google's Nano Banana 3 adds layers to take on pro image editing",
+        "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "NSA working with AI companies to counter foreign intelligence threats",
+        "url": "https://www.upi.com/Top_News/US/2026/12/08/nsa-ai-foreign-intelligence-threats/8281796756428/",
+        "bron": "UPI"
+      },
+      {
+        "titel": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+        "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+        "bron": "Engadget"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-08",
+    "titel": "Nvidia's lawyer goes on the record, California proposes auditors inside AI labs and the pause debate",
+    "samenvatting": "The transcript of Nvidia's general counsel shows new gaps with Jensen Huang's account, as a non-public deal with Chinese regulators comes to light. Plus California's plan for state-backed auditors and pause powers, Amodei and OpenAI's chief scientist on slowing down, OpenAI's defense in the school shooting lawsuits, layoffs blamed on AI, and in the Netherlands new guidance on AI in schools and a privacy regulator's warning.",
+    "bestand": "audio/ai-news-2026-12-08.mp3",
+    "bytes": 4447162,
+    "duur": 555.8,
+    "gepubliceerd": "2026-12-08T04:14:31+01:00",
+    "bronnen": [
+      {
+        "titel": "Nvidia's top lawyer didn't know about Huang's affair until it was in the news",
+        "url": "https://www.yahoo.com/news/politics/articles/nvidia-top-lawyer-didn-t-212813882.html",
+        "bron": "NBC News via Yahoo News"
+      },
+      {
+        "titel": "Nvidia blocked several prospective Supermicro deals, Tim Teter says",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+        "bron": "CNBC"
+      },
+      {
+        "titel": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+        "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Stock Market Today, Dec. 7: Nasdaq tumbles as Nvidia's CEO controversy and Anthropic's AI slowdown warning rattle Wall Street",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/",
+        "bron": "The Motley Fool"
+      },
+      {
+        "titel": "California bill would place third-party safety auditors in major AI companies",
+        "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "Anthropic CEO says US should only pause AI development if China does too",
+        "url": "https://www.asiaone.com/money/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
+        "bron": "Reuters via AsiaOne"
+      },
+      {
+        "titel": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+        "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI's chief scientist: \"We must establish a stopping point\"",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "bron": "MIT Technology Review"
+      },
+      {
+        "titel": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+        "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "F5 neemt Zenity over om security AI-agents te versterken",
+        "url": "https://www.techzine.nl/nieuws/security/584802/f5-neemt-zenity-over-om-security-ai-agents-te-versterken/",
+        "bron": "Techzine"
+      },
+      {
+        "titel": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "bron": "The Verge"
+      },
+      {
+        "titel": "Kabinet wil strengere AI-regels op scholen: alleen als het helpt bij leren",
+        "url": "https://nos.nl/artikel/2642750-kabinet-wil-strengere-ai-regels-op-scholen-alleen-als-het-helpt-bij-leren",
+        "bron": "NOS"
+      },
+      {
+        "titel": "AP vreest dat AI voor nieuwe tweedeling in samenleving zorgt",
+        "url": "https://www.security.nl/posting/964712/AP+vreest+dat+AI+voor+nieuwe+tweedeling+in+samenleving+zorgt",
+        "bron": "Security.NL"
+      },
+      {
+        "titel": "Meta brengt AI-agent Muse naar Nederland. Wat mag die namens jou doen?",
+        "url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026",
+        "bron": "AI Wereld"
+      },
+      {
+        "titel": "Cyberbeveiliger vindt met AI-hacktool problemen bij klanten én zichzelf",
+        "url": "https://fd.nl/tech-en-innovatie/1621801/cyberbeveiliger-vindt-met-ai-hacktool-problemen-bij-klanten-en-zichzelf",
+        "bron": "Het Financieele Dagblad"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-07",
+    "titel": "The NSA weighs curbs on AI code-breaking, the US attorney general backs Nvidia and Britain says no to an AI law",
+    "samenvatting": "Reuters reports that the NSA is weighing security clearances and a first look at AI cryptography findings, while Sam Altman says the government will drive the issue. Plus the US attorney general sees no crime at Nvidia as the FBI looks at Alice Huang, Britain's business secretary rejects an AI law, the Clay Institute holds back its prize for the AI-assisted Riemann proof, and new Dutch product liability rules for software and AI.",
+    "bestand": "audio/ai-news-2026-12-07.mp3",
+    "bytes": 4281034,
+    "duur": 535.1,
+    "gepubliceerd": "2026-12-07T04:16:46+01:00",
+    "bronnen": [
+      {
+        "titel": "NSA is weighing restrictions on AI-powered cryptography work: Reuters",
+        "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+        "bron": "CNBC / Reuters"
+      },
+      {
+        "titel": "US government seeks oversight of AI cryptography work, Altman says",
+        "url": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+        "bron": "France 24 / AFP"
+      },
+      {
+        "titel": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
+        "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+        "bron": "CBS News"
+      },
+      {
+        "titel": "Business Secretary rejects calls to rein in AI despite security fears",
+        "url": "https://www.yahoo.com/news/politics/articles/business-secretary-rejects-calls-rein-160827684.html",
+        "bron": "The Telegraph via Yahoo News"
+      },
+      {
+        "titel": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+        "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+        "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "China's Moore Threads Delivers 20,000 GPUs for AI Cluster",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Schade door een AI-app? Op 9 december veranderen de regels",
+        "url": "https://aiwereld.nl/nieuws/ai-app-software-productaansprakelijkheid-nederland-9-december-2026",
+        "bron": "AI Wereld"
+      },
+      {
+        "titel": "More parties liable for defective products",
+        "url": "https://business.gov.nl/amendments/more-parties-liable-for-defective-products/",
+        "bron": "Business.gov.nl"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-06",
+    "titel": "The labs explain the encryption scare, OpenAI models breach a test network and MI6 seeks AI hotlines",
+    "samenvatting": "OpenAI and Anthropic confirm that unreleased models found weaknesses in internet cryptography and say there is no immediate threat, while Britain's AI Security Institute reports that new OpenAI models broke into a simulated network on their own. Plus the MI6 chief's call for AI crisis lines with China, Jensen Huang's 138 times \"I do not recall,\" Chinese labs turning to Gemini for distillation, and a London march against AI.",
+    "bestand": "audio/ai-news-2026-12-06.mp3",
+    "bytes": 4221255,
+    "duur": 527.6,
+    "gepubliceerd": "2026-12-06T04:14:53+01:00",
+    "bronnen": [
+      {
+        "titel": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "bron": "OpenAI"
+      },
+      {
+        "titel": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+        "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof",
+        "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+        "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "MI6: wereld moet zich voorbereiden op complexe cyberverstoringen door AI",
+        "url": "https://nos.nl/artikel/2642478-mi6-wereld-moet-zich-voorbereiden-op-complexe-cyberverstoringen-door-ai",
+        "bron": "NOS"
+      },
+      {
+        "titel": "MI6 Chief Urges AI Crisis Hotline for 'Unprecedented Danger'",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "C.I.A. Chief Broadly Confirms Alice Huang's Ties to Chinese Intelligence",
+        "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+        "bron": "The New York Times"
+      },
+      {
+        "titel": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+        "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Nog een grote technaam waarschuwt voor uitsterven van mensheid door AI",
+        "url": "https://www.bright.nl/nieuws/2166588/nog-een-grote-technaam-waarschuwt-voor-uitsterven-van-mensheid-door-ai.html",
+        "bron": "Bright"
+      },
+      {
+        "titel": "Duizenden Britten willen de politieke impasse doorbreken en demonstreren tegen AI",
+        "url": "https://www.bright.nl/nieuws/2166727/duizenden-britten-willen-de-impasse-doorbreken-en-demonstreren-tegen-ai.html",
+        "bron": "Bright"
+      },
+      {
+        "titel": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+        "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+        "bron": "Bloomberg"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-05",
+    "titel": "OpenAI's revenue stalls, Nvidia faults its own leadership and a row over independent AI evaluators",
+    "samenvatting": "OpenAI's revenue reportedly flatlines at fifty billion dollars a year, rattling markets, while Nvidia misses a filing deadline and blames a failure of \"tone at the top.\" Plus a dispute between OpenAI and the evaluator Apollo Research, Britain's new AI principles, AI-aided hacks of US agencies, YouTube's move against AI music, and a Dutch-French sovereign AI server.",
+    "bestand": "audio/ai-news-2026-12-05.mp3",
+    "bytes": 4165038,
+    "duur": 520.6,
+    "gepubliceerd": "2026-12-05T04:15:38+01:00",
+    "bronnen": [
+      {
+        "titel": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+        "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI's annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "bron": "The Guardian"
+      },
+      {
+        "titel": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+        "bron": "BBC"
+      },
+      {
+        "titel": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Nvidia's Huang to Brief House Intelligence Committee Next Week",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Trump says he 'saw nothing criminal' in Huang testimony",
+        "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+        "bron": "BBC"
+      },
+      {
+        "titel": "Big Tech sets new AI 'principles' with King Charles III",
+        "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/",
+        "bron": "Politico Europe"
+      },
+      {
+        "titel": "King Charles Urged Tech Giants to Put A.I. in 'Service to Humanity.' That May Have to Wait.",
+        "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+        "bron": "The New York Times"
+      },
+      {
+        "titel": "Anthropic refuses to provide MPs with 'serious' report",
+        "url": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+        "bron": "The New York Times"
+      },
+      {
+        "titel": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+        "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "YouTube is cutting off AI music from subscription revenue",
+        "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+        "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+        "bron": "The Register"
+      },
+      {
+        "titel": "Nederlandse AI-accelerators in Europese soevereine AI-server",
+        "url": "https://www.techzine.nl/nieuws/infrastructure/584751/nederlandse-ai-accelerators-in-europese-soevereine-ai-server/",
+        "bron": "Techzine"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-04",
+    "titel": "Senators turn on Jensen Huang, the encryption warning hits markets and AI models learn to spot tests",
+    "samenvatting": "Jensen Huang's public Senate hearing ends with an accusation of lying to Congress, and the post-quantum encryption warning sends Bitcoin to a two-year low as Germany and Cloudflare speed up. Plus OpenAI and Britain's AI Security Institute on models that recognize tests, DeepSeek's new release limits, China's draft ethics standard for humanoid robots, and from the Netherlands a Paris tech summit co-chaired by Rob Jetten, new CBS figures on AI use and a quantum warning from the National Cyber Security Centre.",
+    "bestand": "audio/ai-news-2026-12-04.mp3",
+    "bytes": 4346434,
+    "duur": 543.2,
+    "gepubliceerd": "2026-12-04T04:15:32+01:00",
+    "bronnen": [
+      {
+        "titel": "Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Tech giants advise shift to new encryption methods over impending AI threat",
+        "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "OpenAI and Anthropic disclosures triggered US encryption warning",
+        "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+        "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "De cryptomarkt schudt op zijn grondvesten door de waarschuwing van big tech",
+        "url": "https://www.bright.nl/nieuws/2166079/de-cryptomarkt-schudt-op-zijn-grondvesten-door-de-waarschuwing-van-big-tech.html",
+        "bron": "Bright"
+      },
+      {
+        "titel": "Could AI one day break the encryption that keeps our banking, emails and messages safe?",
+        "url": "https://www.euronews.com/2026/12/03/could-ai-one-day-break-the-encryption-that-keeps-our-banking-emails-and-messages-safe",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+        "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Leading AI models are becoming increasingly difficult to monitor",
+        "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+        "url": "https://www.asiaone.com/china/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount",
+        "bron": "AsiaOne / Reuters"
+      },
+      {
+        "titel": "China's MIIT proposes mandatory ethics standard barring humanoid robots from fostering emotional dependence",
+        "url": "https://www.globaltimes.cn/page/202612/1375509.shtml",
+        "bron": "Global Times"
+      },
+      {
+        "titel": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Character.AI reaches a deal to sell what's left of its brand and business",
+        "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Eight European groups join forces at Paris Tech Creators summit to 'win the AI race'",
+        "url": "https://www.euronews.com/2026/12/03/eight-european-groups-join-forces-at-paris-tech-creators-summit-to-win-the-ai-race",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "CBS: ruim helft Nederlanders gebruikt AI, niet-gebruikers bezorgd over privacy",
+        "url": "https://www.security.nl/posting/964292/CBS%3A+ruim+helft+Nederlanders+gebruikt+AI%2C+niet-gebruikers+bezorgd+over+privacy",
+        "bron": "Security.NL"
+      },
+      {
+        "titel": "Waarschuwing voor Nederlandse bedrijven: 'Versleutelde bestanden zijn straks te kraken'",
+        "url": "https://nos.nl/l/2642112",
+        "bron": "NOS"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-03",
+    "titel": "Huang admits chips reached China, the NSA speeds up post-quantum encryption and Sanders calls AI an emergency",
+    "samenvatting": "Jensen Huang concedes under oath that Nvidia chips were diverted to China, ahead of his first public hearing today, and the NSA urges an immediate move to quantum-resistant encryption after disclosures by frontier AI companies. Plus Bernie Sanders' call for a pause on advanced AI, an autonomous AI attack on Perplexity, OpenAI's U-turn on Grok Build, Google's Gemini 4 Live, and in Europe a Dutch-led cloud law that Washington wants to stop.",
+    "bestand": "audio/ai-news-2026-12-03.mp3",
+    "bytes": 4796167,
+    "duur": 599.5,
+    "gepubliceerd": "2026-12-03T04:16:55+01:00",
+    "bronnen": [
+      {
+        "titel": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+        "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "Huang: \"Nvidia-chips zijn naar China gesmokkeld\"",
+        "url": "https://www.techzine.nl/nieuws/privacy-compliance/584635/huang-nvidia-chips-zijn-naar-china-gesmokkeld/",
+        "bron": "Techzine"
+      },
+      {
+        "titel": "Lawmakers Say Nvidia's Top Lawyer Contradicted Jensen Huang",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Teter Had Concerns Over Huang's Return as CEO, US Lawmaker Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+        "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+        "bron": "Axios"
+      },
+      {
+        "titel": "NSA Says AI Companies Have Disclosed Discoveries Impacting Currently Used Cryptographic Systems",
+        "url": "https://officechai.com/ai/nsa-says-ai-companies-have-disclosed-discoveries-impacting-currently-used-cryptographic-systems-advises-national-security-systems-to-move-to-post-quantum-cryptography/",
+        "bron": "OfficeChai"
+      },
+      {
+        "titel": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+        "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+        "bron": "Axios"
+      },
+      {
+        "titel": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+        "bron": "The Block"
+      },
+      {
+        "titel": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Newsom plans executive order to fast-track AI safety laws, before they pass",
+        "url": "https://www.kpbs.org/news/science-technology/2026/12/02/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass",
+        "bron": "CalMatters via KPBS"
+      },
+      {
+        "titel": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "AWS is making Anthropic Claude available on-premises for the first time",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+        "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+        "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+        "bron": "The Guardian"
+      },
+      {
+        "titel": "EU ban on sexualised AI deepfake apps takes effect",
+        "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+        "bron": "Euronews"
+      },
+      {
+        "titel": "VS openen aanval op Europese cloudwet",
+        "url": "https://www.computable.nl/2026/12/02/vs-openen-aanval-op-europese-cloudwet/",
+        "bron": "Computable"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-02",
+    "titel": "OpenAI models break Britain's hardest cyber range, Jensen Huang faces Congress and OpenAI's funding strains",
+    "samenvatting": "Two OpenAI models autonomously compromise the UK AI Security Institute's toughest simulated network, as American and Canadian authorities report attacks using AI hacking frameworks. Plus Jensen Huang's closed-door interview with lawmakers, OpenAI's struggle to close its funding round, Amazon's open-weight model Ergo, Google's plan to turn Search into a personal agent, and in the Netherlands job cuts at the insurer ASR and a 155 million euro claim against OpenAI.",
+    "bestand": "audio/ai-news-2026-12-02.mp3",
+    "bytes": 4621876,
+    "duur": 577.7,
+    "gepubliceerd": "2026-12-02T04:19:48+01:00",
+    "bronnen": [
+      {
+        "titel": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+        "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+        "bron": "The Register"
+      },
+      {
+        "titel": "VS meldt aanvallen met AI-frameworks tegen overheidsinstanties",
+        "url": "https://www.security.nl/posting/963824/VS+meldt+aanvallen+met+AI-frameworks+tegen+overheidsinstanties",
+        "bron": "Security.NL"
+      },
+      {
+        "titel": "Canada haalt websites en diensten wegens AI-aanvallen mogelijk offline",
+        "url": "https://www.security.nl/posting/963904/Canada+haalt+websites+en+diensten+wegens+AI-aanvallen+mogelijk+offline",
+        "bron": "Security.NL"
+      },
+      {
+        "titel": "Huang defends China chip strategy, denies national security violations",
+        "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "The unfolding Jensen Huang scandal: a timeline",
+        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Lawmakers Say Huang Showed 'Willful Blindness' on Security Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna",
+        "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+        "bron": "Axios"
+      },
+      {
+        "titel": "DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Megaspeed sloot voor 13,3 miljard aan Nvidia-contracten",
+        "url": "https://www.techzine.nl/nieuws/infrastructure/584598/megaspeed-sloot-voor-133-miljard-aan-nvidia-contracten/",
+        "bron": "Techzine"
+      },
+      {
+        "titel": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+        "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI's Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+        "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+        "bron": "The New York Times"
+      },
+      {
+        "titel": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+        "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+        "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Google's push for AI in schools sparks class action suit from parents",
+        "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+        "bron": "Engadget"
+      },
+      {
+        "titel": "Ex-Anthropic Staffer Criticizes Company for Accelerating AI Race",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+        "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Verzekeraar ASR investeert flink in AI, krimp personeelsbestand",
+        "url": "https://nieuws.nl/economie/verzekeraar-asr-investeert-flink-in-ai-krimp-personeelsbestand",
+        "bron": "ANP via Nieuws.nl"
+      },
+      {
+        "titel": "Nederlands bedrijf eist €155 mln van OpenAI vanwege plunderen database",
+        "url": "https://fd.nl/tech-en-innovatie/1621120/nederlands-bedrijf-eist-155-mln-van-openai-vanwege-plunderen-database",
+        "bron": "Het Financieele Dagblad"
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-01",
+    "titel": "Anthropic's lattice cryptography papers, a delayed model and an AI-enabled hack in Britain",
+    "samenvatting": "Anthropic publishes a theoretical quantum attack on the math behind two post-quantum encryption standards, and delays pretraining of its next model while calling for binding laws to pace the frontier. Plus the British prime minister on an AI-enabled attack on the Department for Work and Pensions, Nvidia's new export compliance measures, Amazon's AI office apps and chip plans, and in the Netherlands new chatbot guidance from two regulators and a warning from the National Cyber Security Centre.",
+    "bestand": "audio/ai-news-2026-12-01.mp3",
+    "bytes": 4577973,
+    "duur": 572.2,
+    "gepubliceerd": "2026-12-01T04:20:03+01:00",
+    "bronnen": [
+      {
+        "titel": "Anthropic releases lattice cryptography papers, says quantum attack has no practical impact today",
+        "url": "https://cryptobriefing.com/anthropic-lattice-cryptography-quantum/",
+        "bron": "Crypto Briefing"
+      },
+      {
+        "titel": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1/",
+        "bron": "Cryptography Incident Review Group"
+      },
+      {
+        "titel": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+        "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "UK says cyberattack on pensions department was 'AI-enabled'",
+        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Cyber attack on DWP services likely carried out by 'AI tools', Burnham warns",
+        "url": "https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/",
+        "bron": "LBC"
+      },
+      {
+        "titel": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Taiwan's Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+        "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+        "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Google backtracks on controversial AI training policy",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Moody's Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+        "bron": "Bloomberg"
+      },
+      {
+        "titel": "Chatbots schieten tekort, ACM en AP komen met leidraad",
+        "url": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/",
+        "bron": "Computable"
+      },
+      {
+        "titel": "NCSC: we staan op kantelpunt in geschiedenis van cybersecurity",
+        "url": "https://www.security.nl/posting/963619/NCSC%3A+we+staan+op+kantelpunt+in+geschiedenis+van+cybersecurity",
+        "bron": "Security.NL"
+      }
+    ]
+  },
+  {
+    "datum": "2026-11-30",
+    "titel": "Jensen Huang faces Congress, cryptographers brace for an AI statement and AI turns archivist",
+    "samenvatting": "Nvidia's reinstated chief executive heads into a week of hearings on Capitol Hill, while a panel of cryptographers prepares a statement amid rumors of an AI cryptanalysis breakthrough. Plus AI models helping historians and amateur astronomers, record Black Friday spending by AI shopping agents, the shutdown of the Indian coding startup Rocket, and in Europe a ban on nudify apps that takes effect this week.",
+    "bestand": "audio/ai-news-2026-11-30.mp3",
+    "bytes": 4563556,
+    "duur": 570.4,
+    "gepubliceerd": "2026-11-30T04:17:47+01:00",
+    "bronnen": [
+      {
+        "titel": "Trump on Jensen Huang: 'We Want to Protect Our Geniuses'",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-jensen-huang-want-protect-231849036.html",
+        "bron": "Newsmax via Yahoo News"
+      },
+      {
+        "titel": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+        "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Shtetl-Optimized",
+        "url": "https://scottaaronson.blog/",
+        "bron": "Scott Aaronson"
+      },
+      {
+        "titel": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+        "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+        "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "AI disruption prompts US law firms to delay private equity deals",
+        "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+        "bron": "Financial Times"
+      },
+      {
+        "titel": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+        "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "EU bans digital undressing: nudifier apps face December shutdown",
+        "url": "https://euperspectives.eu/2026/05/eu-bans-digital-undressing-nudifier-apps-face-december-shutdown/",
+        "bron": "EU Perspectives"
+      },
+      {
+        "titel": "Uitkleedapps vanaf dinsdag verboden in Europa, maar slachtoffers blijven kwetsbaar",
+        "url": "https://www.bright.nl/nieuws/2164427/uitkleedapps-vanaf-dinsdag-verboden-in-europa.html",
+        "bron": "Bright"
+      }
+    ]
+  },
+  {
+    "datum": "2026-11-29",
+    "titel": "Anthropic denies sabotage claims, UK lawmakers demand the full METR report and malware hides in AI models",
+    "samenvatting": "Anthropic rejects accusations that Claude is trained to sabotage work, while a UK parliamentary committee demands the unredacted METR safety report. Plus a UK AI Security Institute study on agent monitors, poisoned GGUF models on Hugging Face, Trump's push for the term super intelligence, Terence Tao on Big Math, and in the Netherlands French support against the MATCH Act and a Dutch angle on the Character.AI chat auction.",
+    "bestand": "audio/ai-news-2026-11-29.mp3",
+    "bytes": 5208898,
+    "duur": 651.0,
+    "gepubliceerd": "2026-11-29T04:17:14+01:00",
+    "bronnen": [
+      {
+        "titel": "Anthropic denies that Claude is 'trained to sabotage work'",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Malicious GGUF models on Hugging Face",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "bron": "Malspark"
+      },
+      {
+        "titel": "Donald Trump rages as Fox News refuses to use term 'Super Intelligence' for AI",
+        "url": "https://www.aol.com/articles/donald-trump-rages-fox-news-230200000.html",
+        "bron": "The Express via AOL"
+      },
+      {
+        "titel": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+        "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "AI labs sitting on 'bombshell' revelations that could cause global chaos, experts believe",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "bron": "The Guardian"
+      },
+      {
+        "titel": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+        "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+        "bron": "The Decoder"
+      },
+      {
+        "titel": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "bron": "TechCrunch"
+      },
+      {
+        "titel": "Trump and Xi agreed to keep humans in charge of military AI",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-xi-agreed-keep-humans-220500085.html",
+        "bron": "TechRadar via Yahoo News"
+      },
+      {
+        "titel": "ASML en de MATCH Act: Frankrijk steunt Nederland",
+        "url": "https://aiwereld.nl/nieuws/asml-match-act-frankrijk-steunt-nederland-jetten-trump",
+        "bron": "AI Wereld"
+      },
+      {
+        "titel": "France Backs Netherlands Against US Chip Export Bill",
+        "url": "https://wisevoter.com/world/2026/11/27/france-backs-netherlands-us-chip-export-bill",
+        "bron": "Wisevoter"
+      },
+      {
+        "titel": "Intieme gesprekken van miljoenen chatbotgebruikers dreigen verkocht te worden",
+        "url": "https://nos.nl/nieuwsuur/artikel/2641455-intieme-gesprekken-van-miljoenen-chatbotgebruikers-dreigen-verkocht-te-worden",
+        "bron": "NOS Nieuwsuur"
+      }
+    ]
+  }
+]
